@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`отображение списка задач 1`] = `
+"Snapshot Diff:
+- First value
++ Second value
+
+@@ -49,33 +49,8 @@
+              alt="Удалить"
+              src="[object Object]"
+            />
+          </button>
+        </li>
+-       <li
+-         class="item-wrapper"
+-       >
+-         <input
+-           checked=""
+-           id="3"
+-           type="checkbox"
+-         />
+-         <label
+-           for="3"
+-         >
+-           <s>
+-             выгулять собаку
+-           </s>
+-         </label>
+-         <button
+-           class="button button-with-icon"
+-           data-alt="Удалить"
+-         >
+-           <img
+-             alt="Удалить"
+-             src="[object Object]"
+-           />
+-         </button>
+-       </li>
+      </ul>
+    </div>
+  </DocumentFragment>"
+`;
